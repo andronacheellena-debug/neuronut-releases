@@ -1,0 +1,10 @@
+{
+  "style_id": "neurolab", "name": "NeuroLab", "tagline": "Identitatea NeuroLab.",
+  "font_family": {"title": "Fraunces.ttf", "title_var": "Bold", "title_ass": "Fraunces", "body": "SpaceGrotesk.ttf", "body_var": "Medium", "body_ass": "Space Grotesk", "accent": "Fraunces-Italic.ttf", "accent_var": "Italic", "accent_ass": "Fraunces"},
+  "color_palette": {"bg": "#0a0a14", "fg": "#f6f4fb", "accent": "#8b7cf6", "surface": "#12121f", "cta": "#ff3d8a", "cta_fg": "#ffffff"},
+  "typography_rules": {"case": "normal", "title_size": 84, "body_size": 48, "sub_size": 64, "max_title_lines": 3, "accent_role": "lavender keyword"},
+  "background_rules": {"photo_first": true, "overlay": "ink gradient bottom", "texture": "none", "grid": false},
+  "subtitle_style": {"preset": "neurolab", "fill": "#f6f4fb", "outline": "#0a0a14", "outline_w": 4, "words": 3, "upper": true, "box": false},
+  "cover_layout": {"title_pos": "bottom-left"}, "carousel_layout": {"cta": "pink pill"}, "motion_rules": {"transitions": "cuts"}, "story_layout": {"bg": "photo", "text": "bottom"},
+  "intensity": {"soft": {}, "balanced": {}, "bold": {"typography_rules": {"title_size": 100}}}
+}

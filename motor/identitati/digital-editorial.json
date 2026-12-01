@@ -1,0 +1,17 @@
+{
+  "style_id": "digital-editorial", "name": "Digital Editorial", "tagline": "Modern, inteligent, structurat.",
+  "font_family": {"title": "SpaceGrotesk.ttf", "title_var": "Bold", "title_ass": "Space Grotesk", "body": "Inter.ttf", "body_var": "Regular", "body_ass": "Inter", "accent": "IBMPlexMono.ttf", "accent_var": "Regular", "accent_ass": "IBM Plex Mono"},
+  "color_palette": {"bg": "#101010", "fg": "#F5F5F5", "accent": "#254BFF", "surface": "#E9F056", "cta": "#254BFF", "cta_fg": "#F5F5F5"},
+  "typography_rules": {"case": "normal", "title_size": 88, "body_size": 44, "sub_size": 60, "max_title_lines": 3, "accent_role": "mono label above title (01 / 02 …)"},
+  "background_rules": {"photo_first": false, "overlay": "none", "texture": "thin grid lines", "grid": true},
+  "subtitle_style": {"preset": "tech", "fill": "#F5F5F5", "outline": "#101010", "outline_w": 2, "words": 3, "upper": false, "box": false},
+  "cover_layout": {"title_pos": "top-left under mono label", "photo_treatment": "photo in frame with grid margin", "accent_mark": "blue rule"},
+  "carousel_layout": {"first": "mono label + strong title + photo framed", "info": "numbered, grid, hierarchy", "narrative": "photo + caption in mono", "cta": "blue button"},
+  "motion_rules": {"transitions": "precise cuts", "zoom": "none", "text_anim": "none", "pace": "measured"},
+  "story_layout": {"bg": "dark with grid", "text": "top, mono label + title"},
+  "intensity": {
+    "soft":     {"typography_rules": {"title_size": 78}, "color_palette": {"bg": "#F5F5F5", "fg": "#101010", "accent": "#254BFF", "surface": "#FFFFFF", "cta": "#101010", "cta_fg": "#F5F5F5"}, "background_rules": {"grid": false}, "accent_usage": "one blue rule"},
+    "balanced": {},
+    "bold":     {"typography_rules": {"title_size": 100, "max_title_lines": 3, "case": "upper"}, "color_palette": {"bg": "#254BFF", "fg": "#F5F5F5", "accent": "#E9F056", "surface": "#101010"}, "accent_usage": "wasabi labels, big numbers"}
+  }
+}

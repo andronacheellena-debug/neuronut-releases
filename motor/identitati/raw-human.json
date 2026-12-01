@@ -1,0 +1,17 @@
+{
+  "style_id": "raw-human", "name": "Raw Human", "tagline": "Autentic, natural, personal.", "default": true,
+  "font_family": {"title": "DMSans.ttf", "title_var": "Bold", "title_ass": "DM Sans", "body": "DMSans.ttf", "body_var": "Regular", "body_ass": "DM Sans", "accent": "Caveat.ttf", "accent_var": "Medium", "accent_ass": "Caveat"},
+  "color_palette": {"bg": "#F2EDE5", "fg": "#45362E", "accent": "#A5AD95", "surface": "#FFFCF7", "cta": "#45362E", "cta_fg": "#FFFCF7"},
+  "typography_rules": {"case": "normal", "title_size": 84, "body_size": 46, "sub_size": 62, "max_title_lines": 3, "accent_role": "handwritten word under title"},
+  "background_rules": {"photo_first": true, "overlay": "warm gradient bottom 0.55", "texture": "none", "grid": false},
+  "subtitle_style": {"preset": "neurolab", "fill": "#FFFCF7", "outline": "#45362E", "outline_w": 3, "words": 3, "upper": false, "box": false},
+  "cover_layout": {"title_pos": "bottom-left", "photo_treatment": "natural, no filter", "accent_mark": "caveat underline"},
+  "carousel_layout": {"first": "photo + title bottom", "info": "paper surface, left-aligned, generous margins", "narrative": "photo + short line", "cta": "soft pill"},
+  "motion_rules": {"transitions": "cut or 6-frame dissolve", "zoom": "none", "text_anim": "fade 150ms", "pace": "natural"},
+  "story_layout": {"bg": "photo full", "text": "bottom third, surface card"},
+  "intensity": {
+    "soft":     {"typography_rules": {"title_size": 76, "sub_size": 58}, "background_rules": {"overlay": "warm gradient bottom 0.45"}, "motion_rules": {"text_anim": "none"}, "accent_usage": "minimal"},
+    "balanced": {},
+    "bold":     {"typography_rules": {"title_size": 96, "sub_size": 68, "max_title_lines": 3}, "color_palette": {"bg": "#45362E", "fg": "#FFFCF7", "accent": "#A5AD95", "surface": "#F2EDE5"}, "background_rules": {"overlay": "warm gradient bottom 0.7"}, "accent_usage": "handwritten accent on every slide"}
+  }
+}

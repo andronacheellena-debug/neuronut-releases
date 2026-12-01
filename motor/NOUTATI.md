@@ -1,0 +1,1 @@
+Gata. De acum, fiecare corectură pe care mi-o dai devine regulă pe loc și îți spun într-un rând ce am notat. Le recitesc pe toate de fiecare dată când pornim, iar o dată pe săptămână îți arăt ce am învățat despre tine. Mă poți întreba oricând: „ce ai învățat despre mine?”

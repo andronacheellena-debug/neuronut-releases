@@ -1,0 +1,17 @@
+{
+  "style_id": "experimental-creative", "name": "Experimental Creative", "tagline": "Expresiv, creativ, îndrăzneț.",
+  "font_family": {"title": "ArchivoBlack.ttf", "title_var": "Regular", "title_ass": "Archivo Black", "body": "SpaceGrotesk.ttf", "body_var": "Medium", "body_ass": "Space Grotesk", "accent": "PlayfairDisplay-Italic.ttf", "accent_var": "Italic", "accent_ass": "Playfair Display"},
+  "color_palette": {"bg": "#171717", "fg": "#E9F056", "accent": "#FF5C34", "surface": "#7118D8", "cta": "#FF5C34", "cta_fg": "#171717"},
+  "typography_rules": {"case": "upper", "title_size": 112, "body_size": 46, "sub_size": 68, "max_title_lines": 3, "accent_role": "italic serif word inside title"},
+  "background_rules": {"photo_first": true, "overlay": "color block behind text", "texture": "cutout photo on solid", "grid": false},
+  "subtitle_style": {"preset": "dinamic", "fill": "#E9F056", "outline": "#171717", "outline_w": 4, "words": 1, "upper": true, "box": true, "box_color": "#171717"},
+  "cover_layout": {"title_pos": "asymmetric, oversized, bleeding edge", "photo_treatment": "cutout on solid color", "accent_mark": "orange block"},
+  "carousel_layout": {"first": "oversized title + photo cutout", "info": "solid color blocks alternating (black / violet / lime)", "narrative": "photo cutout + italic serif line", "cta": "orange block full width"},
+  "motion_rules": {"transitions": "hard cuts + color flash from user CapCut library", "zoom": "punch-in 12% on idea change", "text_anim": "pop-in", "pace": "fast"},
+  "story_layout": {"bg": "solid color block + photo cutout", "text": "oversized, top"},
+  "intensity": {
+    "soft":     {"typography_rules": {"title_size": 92, "case": "normal"}, "color_palette": {"bg": "#171717", "fg": "#F5F5F5", "accent": "#E9F056", "surface": "#171717"}, "background_rules": {"overlay": "dark gradient"}, "accent_usage": "one accent word"},
+    "balanced": {},
+    "bold":     {"typography_rules": {"title_size": 124, "max_title_lines": 3}, "color_palette": {"bg": "#7118D8", "fg": "#E9F056", "accent": "#FF5C34", "surface": "#171717"}, "accent_usage": "blocks + cutouts everywhere"}
+  }
+}
