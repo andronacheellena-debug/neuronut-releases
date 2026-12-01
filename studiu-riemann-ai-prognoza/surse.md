@@ -24,3 +24,25 @@ unite.ai, kingy.ai, digitalapplied.com, cryptonomist, nacionale.com, mean.ceo, a
 
 ## Neidentificate încă (necesare pentru pașii următori)
 Pew, Gallup, Edelman, Eurobarometru, Eurostat, OCDE, studii de cognitive offloading/automation bias, Google Trends post-20.11.
+
+---
+
+## Adăugate la Pasul 2 (descărcate cu curl prin proxy, text extras local; unealta WebFetch nu rezolvă DNS pentru domeniile adăugate)
+
+### Primare citite direct [P]
+- Pew Research Center, „How Americans' opinions and use of AI differ by age", 17.06.2026 (sondaj 17-23.02.2026, N=5.119): https://www.pewresearch.org/internet/2026/06/17/how-opinions-and-use-of-ai-differ-by-age/
+- Pew, „Americans and AI 2026: Chatbots, Smart Devices and Views on Impact" (raport, anexe pe venit/rasă/gen): https://www.pewresearch.org/wp-content/uploads/sites/20/2026/06/PI_2026.06.17_Americans-and-AI_REPORT.pdf
+- Pew, „Why don't Americans use chatbots?": https://www.pewresearch.org/internet/2026/06/17/why-dont-people-use-chatbots/ (descărcat, necitit în detaliu)
+- Eurostat, „64% of 16-24-year-olds used AI in 2025", 10.02.2026: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/edn-20260210-1
+- Eurostat, Statistics Explained, „Use of artificial intelligence by individuals" (date extrase martie 2026; actualizare planificată 17.12.2026): https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/145512.pdf ; set de date `isoc_ai_iaiu`, `isoc_ai_iaiuxr`
+- Stanford HAI, AI Index 2026, cap. 9 „Public Opinion" (pagina și PDF): https://hai.stanford.edu/ai-index/2026-ai-index-report/public-opinion ; https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_9_public_opinion.pdf (sursele de date citate acolo: Ipsos, Pew, Univ. Melbourne/KPMG 2025, 48.340 respondenți, 47 de țări)
+
+### Secundare [S], de reverificat
+- Gallup, „Global Indicator: Artificial Intelligence": https://www.gallup.com/699797/indicator-artificial-intelligence.aspx (inaccesibil: `www.gallup.com` nu e în lista permisă)
+- Edelman Trust Barometer 2026, raport global: https://www.edelman.com/sites/g/files/aatuss191/files/2026-01/2026%20Edelman%20Trust%20Barometer%20Global%20Report_Final.pdf (HTTP 403)
+- Eurostat, „Digitalisation in Europe 2026" (cifra 35% pe baza utilizatorilor de internet; România 19%, Polonia 25% — nereverificat): https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026
+- Literatura despre delegare cognitivă (rezumate de căutare; preprinturi, de citit): arXiv 2601.22430, 2603.10025, 2609.20143, 2604.09444, 2602.21012 (International AI Safety Report 2026)
+- Cifre de produs (utilizatori ChatGPT, Gemini, Claude): doar bloguri agregatoare; nu folosite ca probă, doar ca ordin de mărime
+
+### Neacoperite încă
+OECD (profesii expuse, folosire în firme), ILO, Eurobarometru (încredere în știință și experți), ITU/UN (populația adultă și acces la internet), date pentru China, India, Africa, America Latină, Orientul Mijlociu.
