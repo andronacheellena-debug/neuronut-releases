@@ -46,3 +46,24 @@ Pew, Gallup, Edelman, Eurobarometru, Eurostat, OCDE, studii de cognitive offload
 
 ### Neacoperite încă
 OECD (profesii expuse, folosire în firme), ILO, Eurobarometru (încredere în știință și experți), ITU/UN (populația adultă și acces la internet), date pentru China, India, Africa, America Latină, Orientul Mijlociu.
+
+---
+
+## Adăugate la Pasul 3 (clase de referință)
+
+### Primare citite direct [P]
+- Pew, „34% of U.S. adults have used ChatGPT, about double the share in 2023" (25.06.2025): https://www.pewresearch.org/short-reads/2025/06/25/34-of-us-adults-have-used-chatgpt-about-double-the-share-in-2023/
+- Hales și colab., „A formal proof of the Kepler conjecture" (arXiv 1501.02155, ian. 2015; Flyspeck, HOL Light și Isabelle): https://arxiv.org/abs/1501.02155
+
+### Secundare [S], de reverificat
+- Shin, Kim și colab., „Superhuman artificial intelligence can improve human decision-making by increasing novelty" (PNAS 2023; 5,8 milioane de mutări Go, 71 de ani): https://pmc.ncbi.nlm.nih.gov/articles/PMC10041097/ (descărcare eșuată) ; preprint: https://arxiv.org/pdf/2303.07462 ; dispută de timing: https://arxiv.org/pdf/2012.15035
+- Pew, seria ChatGPT 2023-2026 (18/23/34/44%; 2026 din rezumat; întrebare schimbată în 2026): https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026/
+- Kasparov, „The Chess Master and the Computer": https://web.mit.edu/6.034/wwwbob/kasparov-article.pdf ; Chess.com (Advanced Chess, 1998): https://www.chess.com/blog/Chessable/human-vs-machine-kasparovs-legacy ; Persuasion, „Our Deep Blue Moment": https://www.persuasion.community/p/our-deep-blue-moment
+- Lee Sedol (retragere 2019; interviu 2024): https://www.asiae.co.kr/en/article/2024071117460227986 ; https://thenextweb.com/artificial-intelligence/2019/11/27/world-champion-go-player-retires-ai-cannot-be-defeated/
+- Teorema celor patru culori: https://en.wikipedia.org/wiki/Four_color_theorem (doar ca rezumat de căutare; Wikipedia nu e sursă științifică în acest studiu) ; Gonthier, Coq: https://nuprl-web.cs.cornell.edu/KB/show.php?ID=627 ; Robertson, Sanders, Seymour, Thomas: https://thomas.math.gatech.edu/PAP/fc.pdf
+- Mochizuki/abc: Joshi, arXiv 2505.10568 (partizan) ; LANA project report July 2026: https://ncatlab.org/nlab/files/LANAProject-Report-July2026.pdf ; arXiv 2106.07269 („Some instructive mathematical errors")
+- GPS: Dahmani și Bohbot, „Habitual use of GPS negatively impacts spatial memory during self-guided navigation", Scientific Reports 10:6310 (2020): https://www.nature.com/articles/s41598-020-62877-0
+- Extending Minds with Generative AI (Nature Communications 2025): https://www.nature.com/articles/s41467-025-59906-9 (găsit, necitit)
+
+### Din cunoștințe generale, nesursate [N]
+Liquid Tensor Experiment (Scholze, 2020-2022), Perelman/Poincaré, regulile premiului Clay, Platon despre scriere, tipar, calculator în școli.
